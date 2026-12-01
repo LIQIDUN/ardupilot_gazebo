@@ -3,15 +3,15 @@
     <link name='link_1'>
       <pose>0 0 0 0 -0 0</pose>
       <inertial>
-        <pose>-2.1e-05 0.000147 0.016563 0 -0 0</pose>
-        <mass>0.057604</mass>
+        <pose>0 0 0.0197 0 0 0</pose>
+        <mass>0.100</mass>
         <inertia>
-          <ixx>1.8263e-05</ixx>
-          <ixy>-3.807e-10</ixy>
-          <ixz>-1.4763e-10</ixz>
-          <iyy>1.3985e-05</iyy>
-          <iyz>-2.922e-08</iyz>
-          <izz>2.307e-05</izz>
+          <ixx>4.689e-5</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>3.497e-5</iyy>
+          <iyz>0</iyz>
+          <izz>3.726e-5</izz>
         </inertia>
       </inertial>
       <visual name='link_1_visual'>
@@ -63,15 +63,15 @@
     <link name='link_2'>
       <pose relative_to='joint_2'>0 0 0 0 -0 0</pose>
       <inertial>
-        <pose>0.056726 -0 -0.000271 0 -0 0</pose>
-        <mass>0.039095</mass>
+        <pose>0.055 0 0 0 0 0</pose>
+        <mass>0.070</mass>
         <inertia>
-          <ixx>1.0114e-05</ixx>
-          <ixy>7.2762e-21</ixy>
-          <ixz>2.0973e-19</ixz>
-          <iyy>1.4176e-05</iyy>
-          <iyz>3.677e-21</iyz>
-          <izz>7.7479e-06</izz>
+          <ixx>1.167e-5</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>5.658e-5</iyy>
+          <iyz>0</iyz>
+          <izz>4.958e-5</izz>
         </inertia>
       </inertial>
       <visual name='link_2_visual'>
@@ -123,15 +123,15 @@
     <link name='link_3'>
       <pose relative_to='joint_3'>0 0 0 0 -0 0</pose>
       <inertial>
-        <pose>0.043581 -0.000872 -0.000243 0 -0 0</pose>
-        <mass>0.075843</mass>
+        <pose>0.0436 -0.0015 0 0 0 0</pose>
+        <mass>0.170</mass>
         <inertia>
-          <ixx>1.4302e-05</ixx>
-          <ixy>2.9527e-10</ixy>
-          <ixz>-1.407e-12</ixz>
-          <iyy>2.3711e-05</iyy>
-          <iyz>-4.2397e-20</iyz>
-          <izz>1.4547e-05</izz>
+          <ixx>4.154e-5</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>2.1020e-4</iyy>
+          <iyz>0</iyz>
+          <izz>1.8248e-4</izz>
         </inertia>
       </inertial>
       <visual name='link_3_visual'>
@@ -183,15 +183,15 @@
     <link name='link_4'>
       <pose relative_to='joint_4'>0 0 0 0 -0 0</pose>
       <inertial>
-        <pose>0.044666 0.009062 0.000129 0 -0 0</pose>
-        <mass>0.038113</mass>
+        <pose>0.0431 0.0077 0 0 0 0</pose>
+        <mass>0.100</mass>
         <inertia>
-          <ixx>7.4825e-06</ixx>
-          <ixy>-5.112e-07</ixy>
-          <ixz>3.807e-10</ixz>
-          <iyy>1.0505e-05</iyy>
-          <iyz>-1.4763e-10</iyz>
-          <izz>1.2542e-05</izz>
+          <ixx>2.061e-5</ixx>
+          <ixy>-1.465e-6</ixy>
+          <ixz>0</ixz>
+          <iyy>3.621e-5</iyy>
+          <iyz>0</iyz>
+          <izz>4.067e-5</izz>
         </inertia>
       </inertial>
       <visual name='link_4_visual'>
@@ -275,13 +275,15 @@
     <link name='link_5'>
       <pose relative_to='joint_5'>0 0 0 0 -0 0</pose>
       <inertial>
-        <!-- 稍微上移重心，合并了基座的10g和原来link5的10g -->
-        <pose>0 0 0.01 0 -0 0</pose>
-        <mass>0.02</mass>
-        <!-- 【核心修复】将极度微小的 1.9e-08 提升到安全的 1e-05，彻底解决抽风和撕裂 -->
+        <pose>0 0 0.020 0 0 0</pose>
+        <mass>0.080</mass>
         <inertia>
-          <ixx>1e-05</ixx><ixy>0</ixy><ixz>0</ixz>
-          <iyy>1e-05</iyy><iyz>0</iyz><izz>1e-05</izz>
+          <ixx>3.467e-5</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>1.667e-5</iyy>
+          <iyz>0</iyz>
+          <izz>3.000e-5</izz>
         </inertia>
       </inertial>
 
@@ -345,10 +347,15 @@
       <!-- 手指长 42mm，从关节再向上延伸 21mm 为中心 -->
       <pose relative_to='left_finger_joint'>0 0 0.021 0 0 0</pose>
       <inertial>
-        <mass>0.005</mass> <!-- 5g -->
+        <pose>0 0 0 0 0 0</pose>
+        <mass>0.012</mass>
         <inertia>
-          <ixx>1e-05</ixx><ixy>0</ixy><ixz>0</ixz>
-          <iyy>1e-05</iyy><iyz>0</iyz><izz>1e-05</izz>
+          <ixx>1.864e-6</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>2.164e-6</iyy>
+          <iyz>0</iyz>
+          <izz>5.000e-7</izz>
         </inertia>
       </inertial>
       <visual name='left_finger_visual'>
@@ -388,10 +395,15 @@
     <link name='right_finger'>
       <pose relative_to='right_finger_joint'>0 0 0.021 0 0 0</pose>
       <inertial>
-        <mass>0.005</mass>
+        <pose>0 0 0 0 0 0</pose>
+        <mass>0.012</mass>
         <inertia>
-          <ixx>1e-05</ixx><ixy>0</ixy><ixz>0</ixz>
-          <iyy>1e-05</iyy><iyz>0</iyz><izz>1e-05</izz>
+          <ixx>1.864e-6</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>2.164e-6</iyy>
+          <iyz>0</iyz>
+          <izz>5.000e-7</izz>
         </inertia>
       </inertial>
       <visual name='right_finger_visual'>
