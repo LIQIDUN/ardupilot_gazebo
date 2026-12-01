@@ -2,15 +2,15 @@
   <model name='am'>
     <link name='base_link'>
       <inertial>
-        <pose>0.0 -0.000647 0.024368 0 -0 0</pose>
-        <mass>2.3411</mass>
+        <pose>0 -0.000647 0.0311429717519 0 -0 0</pose>
+        <mass>2.865252379925</mass>
         <inertia>
-          <ixx>0.0013622</ixx>
-          <ixy>1.2109e-05</ixy>
-          <ixz>2.1278e-05</ixz>
-          <iyy>0.011253</iyy>
-          <iyz>1.003e-06</iyz>
-          <izz>0.011215</izz>
+          <ixx>0.0269008713834</ixx>
+          <ixy>0.00059477812634</ixy>
+          <ixz>-8.73588209007e-07</ixz>
+          <iyy>0.0961089808835</iyy>
+          <iyz>-9.50601336127e-06</iyz>
+          <izz>0.0841984828924</izz>
         </inertia>
       </inertial>
       <!-- <collision name='base_link_collision'>
@@ -180,15 +180,15 @@
     <link name='tilt_0_Link'>
       <pose relative_to='tilt_0_joint'>0 0 0 0 -0 0</pose>
       <inertial>
-        <pose>0.028311 -0 -0 0 -0 0</pose>
-        <mass>0.94736</mass>
+        <pose>0.0174985880354 0 0 0 -0 0</pose>
+        <mass>0.343623810038</mass>
         <inertia>
-          <ixx>0.0033591</ixx>
-          <ixy>-3.2015e-12</ixy>
-          <ixz>5.825e-11</ixz>
-          <iyy>0.0032937</iyy>
-          <iyz>6.3798e-10</iyz>
-          <izz>0.0001883</izz>
+          <ixx>0.0202950691871</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.0204226907369</iyy>
+          <iyz>0</iyz>
+          <izz>0.000219993247321</izz>
         </inertia>
       </inertial>
       <collision name='tilt_0_Link_collision'>
@@ -235,10 +235,10 @@
         <pose>0 0 0.005 0 -0 0</pose>
         <mass>0.025</mass>  <!-- 25克 -->
         <inertia>
-          <ixx>0.00005</ixx>
-          <ixy>0</ixy>
+          <ixx>0.000162480428752</ixx>
+          <ixy>-0.000148931284659</ixy>
           <ixz>0</ixz>
-          <iyy>0.00005</iyy>
+          <iyy>0.000137640683152</iyy>
           <iyz>0</iyz>
           <izz>0.0003</izz>  <!-- 匹配 15 寸桨的转动惯量 -->
         </inertia>
@@ -287,10 +287,10 @@
         <pose>-0 -0 0.005 0 -0 0</pose>
         <mass>0.025</mass>  <!-- 25克 -->
         <inertia>
-          <ixx>0.00005</ixx>
-          <ixy>0</ixy>
+          <ixx>0.000162480428752</ixx>
+          <ixy>-0.000148931284659</ixy>
           <ixz>0</ixz>
-          <iyy>0.00005</iyy>
+          <iyy>0.000137640683152</iyy>
           <iyz>0</iyz>
           <izz>0.0003</izz>  <!-- 匹配 15 寸桨的转动惯量 -->
         </inertia>
@@ -336,15 +336,15 @@
     <link name='tilt_1_Link'>
       <pose relative_to='tilt_1_joint'>0 0 0 0 -0 0</pose>
       <inertial>
-        <pose>0.028311 -0 -0 0 -0 0</pose>
-        <mass>0.94736</mass>
+        <pose>0.0174985880354 0 0 0 -0 0</pose>
+        <mass>0.343623810038</mass>
         <inertia>
-          <ixx>0.0033591</ixx>
-          <ixy>-3.2015e-12</ixy>
-          <ixz>5.825e-11</ixz>
-          <iyy>0.0032937</iyy>
-          <iyz>6.3798e-10</iyz>
-          <izz>0.0001883</izz>
+          <ixx>0.0202950691871</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.0204226907369</iyy>
+          <iyz>0</iyz>
+          <izz>0.000219993247321</izz>
         </inertia>
       </inertial>
       <collision name='tilt_1_Link_collision'>
@@ -391,10 +391,10 @@
         <pose>-0 -0 0.005 0 -0 0</pose>
         <mass>0.025</mass>  <!-- 25克 -->
         <inertia>
-          <ixx>0.00005</ixx>
-          <ixy>0</ixy>
+          <ixx>0.000162480428752</ixx>
+          <ixy>-0.000148931284659</ixy>
           <ixz>0</ixz>
-          <iyy>0.00005</iyy>
+          <iyy>0.000137640683152</iyy>
           <iyz>0</iyz>
           <izz>0.0003</izz>  <!-- 匹配 15 寸桨的转动惯量 -->
         </inertia>
@@ -443,10 +443,10 @@
         <pose>0 0 0.005 0 -0 0</pose>
         <mass>0.025</mass>  <!-- 25克 -->
         <inertia>
-          <ixx>0.00005</ixx>
-          <ixy>0</ixy>
+          <ixx>0.000162480428752</ixx>
+          <ixy>-0.000148931284659</ixy>
           <ixz>0</ixz>
-          <iyy>0.00005</iyy>
+          <iyy>0.000137640683152</iyy>
           <iyz>0</iyz>
           <izz>0.0003</izz>  <!-- 匹配 15 寸桨的转动惯量 -->
         </inertia>
