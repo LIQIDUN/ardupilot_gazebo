@@ -222,8 +222,6 @@
           <upper>1e+16</upper>
         </limit>
         <dynamics>
-          <damping>0.002</damping>   
-          <friction>0.005</friction> 
           <spring_reference>0</spring_reference>
           <spring_stiffness>0</spring_stiffness>
         </dynamics>
@@ -274,8 +272,6 @@
           <upper>1e+16</upper>
         </limit>
         <dynamics>
-          <damping>0.002</damping>   
-          <friction>0.005</friction> 
           <spring_reference>0</spring_reference>
           <spring_stiffness>0</spring_stiffness>
         </dynamics>
@@ -378,8 +374,6 @@
           <upper>1e+16</upper>
         </limit>
         <dynamics>
-          <damping>0.002</damping>   
-          <friction>0.005</friction> 
           <spring_reference>0</spring_reference>
           <spring_stiffness>0</spring_stiffness>
         </dynamics>
@@ -430,8 +424,6 @@
           <upper>1e+16</upper>
         </limit>
         <dynamics>
-          <!-- <damping>0.002</damping>   
-          <friction>0.005</friction>  -->
           <spring_reference>0</spring_reference>
           <spring_stiffness>0</spring_stiffness>
         </dynamics>
@@ -479,20 +471,20 @@
     <!-- ========================================================== -->
 
     <!-- Aero Prop 0 (CCW) -->
-    <plugin name="rotor_0_blade_1" filename="libLiftDragPlugin.so"><a0>0.3</a0><alpha_stall>1.4</alpha_stall><cla>4.25</cla><cda>0.10</cda><cma>0.0</cma><cla_stall>-0.025</cla_stall><cda_stall>0.0</cda_stall><cma_stall>0.0</cma_stall><area>0.0045</area><air_density>1.2041</air_density><cp>0.13 0 0</cp><forward>0 1 0</forward><upward>0 0 1</upward><link_name>properller_0_Link</link_name></plugin>
-    <plugin name="rotor_0_blade_2" filename="libLiftDragPlugin.so"><a0>0.3</a0><alpha_stall>1.4</alpha_stall><cla>4.25</cla><cda>0.10</cda><cma>0.0</cma><cla_stall>-0.025</cla_stall><cda_stall>0.0</cda_stall><cma_stall>0.0</cma_stall><area>0.0045</area><air_density>1.2041</air_density><cp>-0.13 0 0</cp><forward>0 -1 0</forward><upward>0 0 1</upward><link_name>properller_0_Link</link_name></plugin>
+    <plugin name="rotor_0_blade_1" filename="libLiftDragPlugin.so"><a0>0.3</a0><alpha_stall>1.4</alpha_stall><cla>1.72178179372</cla><cda>0.266009546923</cda><cma>0.0</cma><cla_stall>-0.025</cla_stall><cda_stall>0.0</cda_stall><cma_stall>0.0</cma_stall><area>0.0045</area><air_density>1.2041</air_density><cp>0.13 0 0</cp><forward>0 1 0</forward><upward>0 0 1</upward><link_name>properller_0_Link</link_name></plugin>
+    <plugin name="rotor_0_blade_2" filename="libLiftDragPlugin.so"><a0>0.3</a0><alpha_stall>1.4</alpha_stall><cla>1.72178179372</cla><cda>0.266009546923</cda><cma>0.0</cma><cla_stall>-0.025</cla_stall><cda_stall>0.0</cda_stall><cma_stall>0.0</cma_stall><area>0.0045</area><air_density>1.2041</air_density><cp>-0.13 0 0</cp><forward>0 -1 0</forward><upward>0 0 1</upward><link_name>properller_0_Link</link_name></plugin>
 
     <!-- Aero Prop 1 (CCW) -->
-    <plugin name="rotor_1_blade_1" filename="libLiftDragPlugin.so"><a0>0.3</a0><alpha_stall>1.4</alpha_stall><cla>4.25</cla><cda>0.10</cda><cma>0.0</cma><cla_stall>-0.025</cla_stall><cda_stall>0.0</cda_stall><cma_stall>0.0</cma_stall><area>0.0045</area><air_density>1.2041</air_density><cp>0.13 0 0</cp><forward>0 1 0</forward><upward>0 0 1</upward><link_name>properller_1_Link</link_name></plugin>
-    <plugin name="rotor_1_blade_2" filename="libLiftDragPlugin.so"><a0>0.3</a0><alpha_stall>1.4</alpha_stall><cla>4.25</cla><cda>0.10</cda><cma>0.0</cma><cla_stall>-0.025</cla_stall><cda_stall>0.0</cda_stall><cma_stall>0.0</cma_stall><area>0.0045</area><air_density>1.2041</air_density><cp>-0.13 0 0</cp><forward>0 -1 0</forward><upward>0 0 1</upward><link_name>properller_1_Link</link_name></plugin>
+    <plugin name="rotor_1_blade_1" filename="libLiftDragPlugin.so"><a0>0.3</a0><alpha_stall>1.4</alpha_stall><cla>1.72178179372</cla><cda>0.266009546923</cda><cma>0.0</cma><cla_stall>-0.025</cla_stall><cda_stall>0.0</cda_stall><cma_stall>0.0</cma_stall><area>0.0045</area><air_density>1.2041</air_density><cp>0.13 0 0</cp><forward>0 1 0</forward><upward>0 0 1</upward><link_name>properller_1_Link</link_name></plugin>
+    <plugin name="rotor_1_blade_2" filename="libLiftDragPlugin.so"><a0>0.3</a0><alpha_stall>1.4</alpha_stall><cla>1.72178179372</cla><cda>0.266009546923</cda><cma>0.0</cma><cla_stall>-0.025</cla_stall><cda_stall>0.0</cda_stall><cma_stall>0.0</cma_stall><area>0.0045</area><air_density>1.2041</air_density><cp>-0.13 0 0</cp><forward>0 -1 0</forward><upward>0 0 1</upward><link_name>properller_1_Link</link_name></plugin>
 
     <!-- Aero Prop 2 (CW) -->
-    <plugin name="rotor_2_blade_1" filename="libLiftDragPlugin.so"><a0>0.3</a0><alpha_stall>1.4</alpha_stall><cla>4.25</cla><cda>0.10</cda><cma>0.0</cma><cla_stall>-0.025</cla_stall><cda_stall>0.0</cda_stall><cma_stall>0.0</cma_stall><area>0.0045</area><air_density>1.2041</air_density><cp>0.13 0 0</cp><forward>0 -1 0</forward><upward>0 0 1</upward><link_name>properller_2_Link</link_name></plugin>
-    <plugin name="rotor_2_blade_2" filename="libLiftDragPlugin.so"><a0>0.3</a0><alpha_stall>1.4</alpha_stall><cla>4.25</cla><cda>0.10</cda><cma>0.0</cma><cla_stall>-0.025</cla_stall><cda_stall>0.0</cda_stall><cma_stall>0.0</cma_stall><area>0.0045</area><air_density>1.2041</air_density><cp>-0.13 0 0</cp><forward>0 1 0</forward><upward>0 0 1</upward><link_name>properller_2_Link</link_name></plugin>
+    <plugin name="rotor_2_blade_1" filename="libLiftDragPlugin.so"><a0>0.3</a0><alpha_stall>1.4</alpha_stall><cla>1.72178179372</cla><cda>0.266009546923</cda><cma>0.0</cma><cla_stall>-0.025</cla_stall><cda_stall>0.0</cda_stall><cma_stall>0.0</cma_stall><area>0.0045</area><air_density>1.2041</air_density><cp>0.13 0 0</cp><forward>0 -1 0</forward><upward>0 0 1</upward><link_name>properller_2_Link</link_name></plugin>
+    <plugin name="rotor_2_blade_2" filename="libLiftDragPlugin.so"><a0>0.3</a0><alpha_stall>1.4</alpha_stall><cla>1.72178179372</cla><cda>0.266009546923</cda><cma>0.0</cma><cla_stall>-0.025</cla_stall><cda_stall>0.0</cda_stall><cma_stall>0.0</cma_stall><area>0.0045</area><air_density>1.2041</air_density><cp>-0.13 0 0</cp><forward>0 1 0</forward><upward>0 0 1</upward><link_name>properller_2_Link</link_name></plugin>
 
     <!-- Aero Prop 3 (CW) -->
-    <plugin name="rotor_3_blade_1" filename="libLiftDragPlugin.so"><a0>0.3</a0><alpha_stall>1.4</alpha_stall><cla>4.25</cla><cda>0.10</cda><cma>0.0</cma><cla_stall>-0.025</cla_stall><cda_stall>0.0</cda_stall><cma_stall>0.0</cma_stall><area>0.0045</area><air_density>1.2041</air_density><cp>0.13 0 0</cp><forward>0 -1 0</forward><upward>0 0 1</upward><link_name>properller_3_Link</link_name></plugin>
-    <plugin name="rotor_3_blade_2" filename="libLiftDragPlugin.so"><a0>0.3</a0><alpha_stall>1.4</alpha_stall><cla>4.25</cla><cda>0.10</cda><cma>0.0</cma><cla_stall>-0.025</cla_stall><cda_stall>0.0</cda_stall><cma_stall>0.0</cma_stall><area>0.0045</area><air_density>1.2041</air_density><cp>-0.13 0 0</cp><forward>0 1 0</forward><upward>0 0 1</upward><link_name>properller_3_Link</link_name></plugin>
+    <plugin name="rotor_3_blade_1" filename="libLiftDragPlugin.so"><a0>0.3</a0><alpha_stall>1.4</alpha_stall><cla>1.72178179372</cla><cda>0.266009546923</cda><cma>0.0</cma><cla_stall>-0.025</cla_stall><cda_stall>0.0</cda_stall><cma_stall>0.0</cma_stall><area>0.0045</area><air_density>1.2041</air_density><cp>0.13 0 0</cp><forward>0 -1 0</forward><upward>0 0 1</upward><link_name>properller_3_Link</link_name></plugin>
+    <plugin name="rotor_3_blade_2" filename="libLiftDragPlugin.so"><a0>0.3</a0><alpha_stall>1.4</alpha_stall><cla>1.72178179372</cla><cda>0.266009546923</cda><cma>0.0</cma><cla_stall>-0.025</cla_stall><cda_stall>0.0</cda_stall><cma_stall>0.0</cma_stall><area>0.0045</area><air_density>1.2041</air_density><cp>-0.13 0 0</cp><forward>0 1 0</forward><upward>0 0 1</upward><link_name>properller_3_Link</link_name></plugin>
 
     <!-- ArduPilot Control -->
     <plugin name="ardupilot_plugin" filename="libArduPilotPlugin.so">
@@ -504,10 +496,10 @@
       <connectionTimeoutMaxCount>5</connectionTimeoutMaxCount>
 
       <!-- Motors (0-3) -->
-      <control channel="0"><type>VELOCITY</type><offset>0</offset><p_gain>0.20</p_gain><i_gain>0</i_gain><d_gain>0</d_gain><i_max>0</i_max><i_min>0</i_min><cmd_max>2.5</cmd_max><cmd_min>-2.5</cmd_min><jointName>properller_0_joint</jointName><multiplier>800</multiplier></control>
-      <control channel="1"><type>VELOCITY</type><offset>0</offset><p_gain>0.20</p_gain><i_gain>0</i_gain><d_gain>0</d_gain><i_max>0</i_max><i_min>0</i_min><cmd_max>2.5</cmd_max><cmd_min>-2.5</cmd_min><jointName>properller_1_joint</jointName><multiplier>800</multiplier></control>
-      <control channel="2"><type>VELOCITY</type><offset>0</offset><p_gain>0.20</p_gain><i_gain>0</i_gain><d_gain>0</d_gain><i_max>0</i_max><i_min>0</i_min><cmd_max>2.5</cmd_max><cmd_min>-2.5</cmd_min><jointName>properller_2_joint</jointName><multiplier>-800</multiplier></control>
-      <control channel="3"><type>VELOCITY</type><offset>0</offset><p_gain>0.20</p_gain><i_gain>0</i_gain><d_gain>0</d_gain><i_max>0</i_max><i_min>0</i_min><cmd_max>2.5</cmd_max><cmd_min>-2.5</cmd_min><jointName>properller_3_joint</jointName><multiplier>-800</multiplier></control>
+      <control channel="0"><type>VELOCITY</type><offset>0</offset><p_gain>0.0051127</p_gain><i_gain>0</i_gain><d_gain>0</d_gain><i_max>0</i_max><i_min>0</i_min><cmd_max>0.60</cmd_max><cmd_min>-0.60</cmd_min><jointName>properller_0_joint</jointName><multiplier>803.66772938</multiplier></control>
+      <control channel="1"><type>VELOCITY</type><offset>0</offset><p_gain>0.0051127</p_gain><i_gain>0</i_gain><d_gain>0</d_gain><i_max>0</i_max><i_min>0</i_min><cmd_max>0.60</cmd_max><cmd_min>-0.60</cmd_min><jointName>properller_1_joint</jointName><multiplier>803.66772938</multiplier></control>
+      <control channel="2"><type>VELOCITY</type><offset>0</offset><p_gain>0.0051127</p_gain><i_gain>0</i_gain><d_gain>0</d_gain><i_max>0</i_max><i_min>0</i_min><cmd_max>0.60</cmd_max><cmd_min>-0.60</cmd_min><jointName>properller_2_joint</jointName><multiplier>-803.66772938</multiplier></control>
+      <control channel="3"><type>VELOCITY</type><offset>0</offset><p_gain>0.0051127</p_gain><i_gain>0</i_gain><d_gain>0</d_gain><i_max>0</i_max><i_min>0</i_min><cmd_max>0.60</cmd_max><cmd_min>-0.60</cmd_min><jointName>properller_3_joint</jointName><multiplier>-803.66772938</multiplier></control>
 
       <!-- Tilt Servos (4-7)  -->
       <!-- deg_out_red = multiplier*(input(pwm to 0-1)+offset) -->
