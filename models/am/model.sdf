@@ -510,7 +510,7 @@
       <control channel="7">
         <type>POSITION</type>
         <offset>-0.5</offset>
-        <p_gain>20.0</p_gain>
+        <p_gain>40.0</p_gain>
         <i_gain>0</i_gain>
         <d_gain>0.05</d_gain>
         <i_max>0</i_max>
